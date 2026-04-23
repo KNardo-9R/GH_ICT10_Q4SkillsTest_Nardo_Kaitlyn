@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>NumPy and Matplotlib</title>
+    <py-config>
+        packages = ['numpy', 'matplotlib']
+    </py-config>
+
+    <style> 
+        body{
+            justify-content: center; 
+            text-align: center; 
+            background-color: lightcyan;
+        }
+        
+        .header{
+            background-color: skyblue;  
+            padding: 15px;
+            margin-left:300px; 
+            margin-right:300px; 
+            border-radius:20px;
+            color: white
+        }
+
+        .container1{
+            background-color: skyblue; 
+            color: white;
+            padding: 20px;
+            margin-left: 250px;
+            margin-right: 250px;
+            margin-top: 10px;
+            border-radius: 20px;
+        }
+    </style>
+    <title>SKILLS TEST</title>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Student Attendance Tracker</h1>
+        <h4>See your absences in graph form!</h4>
+    </div>
+
+    <div class="container1">
+        <form>
+            <label for="day_picked">Select day:</label>
+            <select id="day_picked">
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+            </select>
+            <br><br>
+            <label for="absences_input">No. of absences:</label>
+            <input type="number" id="absences_input" placeholder="Number of absences">
+            <br><br>
+        </form>
+
+        <input type="button" value="Submit" py-click="clicked"> 
+        <div id="graphsubmit"></div>
+    </div>
+    
+     <div id="graph-output"></div> 
+     <py-script src="main.py"></py-script>  
+</body>
+</html>
